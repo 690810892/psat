@@ -19,7 +19,8 @@ and shipped to real users (currently v0.9.0-beta.1).
   4 minutes / 172k tokens vs 6 minutes / 672k tokens for the runner-up
 
 ## Screenshots
-<!-- add UI screenshots / demo GIF here -->
+ScreenShot_2026-12-23_111537_834.png
+ScreenShot_2026-12-23_111603_457.png
 
 Note: PSAT is a commercial/industrial product, so the source code is
 not public. This page is a project overview only.
